@@ -290,8 +290,8 @@ footer .in{display:flex;gap:10px 30px;flex-wrap:wrap;justify-content:space-betwe
   <p class="note">Prefer email? Write to me at <a href="mailto:humzarashid2@gmail.com">humzarashid2@gmail.com</a>.</p>
  </div>
  <form id="form" novalidate>
-  <label>Name<input id="f_name" autocomplete="name" required></label>
-  <label>Email<input id="f_email" type="email" autocomplete="email" required></label>
+  <label>Name<input id="f_name" autocomplete="name" placeholder="First and last name" required></label>
+  <label>Email<input id="f_email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
   <label>Where you are now<select id="f_stage" required>
    <option value="">Choose one</option><option>High school student</option><option>College freshman or sophomore</option><option>College junior or senior</option><option>Applying this cycle</option><option>Gap year or graduate</option><option>Reapplicant</option><option>Considering MD/MBA or MPH</option>
   </select></label>
@@ -325,7 +325,7 @@ $("form").addEventListener("submit",e=>{
  e.preventDefault();
  const v={name:$("f_name").value.trim(),email:$("f_email").value.trim(),stage:$("f_stage").value,track:$("f_track").value,school:$("f_school").value.trim(),goals:$("f_goals").value.trim()};
  if(!v.name||!v.email||!v.stage||!v.goals){msg("Please add your name, email, stage and goals.","bad");return}
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email)){msg("Please check your email address.","bad");return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email)){msg("Please enter a full email address, like you@example.com.","bad");return}
  last=`Name: ${v.name}\nEmail: ${v.email}\nWhere I am now: ${v.stage}\nPrograms I'm aiming for: ${v.track||"Not sure yet"}\nSchool and year: ${v.school||"Not given"}\n\nMy goals and top questions:\n${v.goals}\n`;
  const href=`mailto:${TO}?subject=${encodeURIComponent("Strategy session request: "+v.name)}&body=${encodeURIComponent(last)}`;
  const a=$("mail");a.href=href;a.style.display="";$("copy").style.display="";
