@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humza Rashid Advising</title>
+<meta name="description" content="One-on-one medical school strategy sessions with Humza Rashid, an MD candidate at UConn with an MBA from Emory and an MPH in progress at Harvard Chan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#fbf8f2;
+--bg2:#eef3ee;
+--card:#ffffff;
+--ink:#16241d;
+--mute:#5b6a61;
+--line:#e4e0d6;
+--green:#173f31;
+--deep:#10302a;
+--green2:#2f6b4f;
+--lime:#f6efe0;
+--peach:#ee9b74;
+--rust:#b04a2a;
+--cream:#fbf8f2;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+em{font-style:italic;font-family:Fraunces,Georgia,serif}
+.in{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;border:0;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+.lime{background:var(--cream);color:var(--green);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.lime:hover{background:#fff}
+.dark{background:var(--green);color:var(--cream);box-shadow:0 6px 18px rgba(23,63,49,.22)}
+.dark:hover{background:#1f513f}
+.line{color:var(--cream);border:1px solid rgba(244,239,227,.35);background:transparent}
+
+.hero{background:radial-gradient(120% 90% at 85% 20%,#24584a 0%,var(--green) 45%,var(--deep) 100%);color:var(--cream);position:relative;overflow:hidden}
+nav{display:flex;align-items:center;gap:8px 26px;padding:22px 0;flex-wrap:wrap;position:relative;z-index:1}
+.logo{display:flex;align-items:center;gap:10px;font-family:Fraunces,Georgia,serif;font-size:21px;color:var(--cream);text-decoration:none;margin-right:auto}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--peach);box-shadow:0 0 0 6px rgba(242,167,124,.18)}
+nav a.l{color:#cfdccd;text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}
+nav a.l:hover{color:#fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;padding:36px 0 56px;position:relative;z-index:1}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:#f5c3a8;margin-bottom:18px}
+.kick::before{content:"";width:28px;height:1px;background:var(--peach)}
+.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.01em}
+.hero h1 em{color:var(--peach)}
+.hero p.sub{font-size:19px;color:#d3dfd1;max-width:31em;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.art{width:100%;max-width:470px;justify-self:end}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.art{justify-self:center;max-width:300px;order:-1;margin-bottom:-10px}}
+.creds{border-top:1px solid rgba(244,239,227,.18);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;z-index:1}
+.creds div{padding:20px 16px 26px 0}
+.creds b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:21px;color:#fff;line-height:1.2}
+.creds span{font-size:14px;color:#a9bfac}
+@media(max-width:820px){.creds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+section{padding:88px 0 0}
+.eyebrow{font-size:14px;font-weight:600;color:var(--green2);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--peach)}
+h2{font-size:clamp(32px,4.4vw,50px)}
+.lede{color:var(--mute);font-size:18px;max-width:36em;margin:14px 0 0}
+
+.offer{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:32px;overflow:hidden;box-shadow:0 24px 60px rgba(22,36,29,.08)}
+.offer .l{background:linear-gradient(160deg,#1f513f,var(--deep));color:var(--cream);padding:40px;display:flex;flex-direction:column;gap:6px;position:relative;overflow:hidden}
+.offer .l svg{position:absolute;right:-40px;bottom:-40px;width:240px;opacity:.5}
+.offer .l h3{font-size:34px;position:relative}
+.price{font-family:Fraunces,Georgia,serif;font-size:84px;line-height:1;margin:22px 0 4px;position:relative}
+.price small{font-size:20px;color:#a9bfac;margin-left:6px}
+.offer .l p{color:#cfdccd;margin:0 0 26px;position:relative}
+.offer .l .btn{align-self:flex-start;margin-top:auto;position:relative}
+.offer .r{padding:40px}
+.offer .r h4{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--green2)}
+.cover{list-style:none;padding:0;margin:0}
+.cover li{display:grid;grid-template-columns:28px minmax(0,1fr);padding:16px 0;border-top:1px solid var(--line)}
+.cover li:first-child{border-top:0}
+.cover li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--peach);margin-top:9px}
+.cover b{display:block;font-weight:600}
+.cover span{color:var(--mute);font-size:16px}
+@media(max-width:820px){.offer{grid-template-columns:minmax(0,1fr)}.offer .l,.offer .r{padding:28px}}
+
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:36px}
+.who div{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 10px 30px rgba(22,36,29,.05)}
+.who h3{font-size:25px;margin-bottom:10px}
+.who p{margin:0;color:var(--mute)}
+@media(max-width:820px){.who{grid-template-columns:minmax(0,1fr);gap:22px}}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.about p{color:var(--mute);margin:16px 0 0}
+.about p b{color:var(--ink);font-weight:600}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr);gap:28px}}
+.path{position:relative;margin-top:44px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.path::before{content:"";position:absolute;left:6px;right:6px;top:7px;height:1px;background:var(--line)}
+.path div{position:relative;padding:30px 14px 0 0}
+.path div::before{content:"";position:absolute;left:0;top:0;width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--green2)}
+.path div.now::before{background:var(--peach);border-color:var(--peach)}
+.path b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:32px;line-height:1}
+.path span{display:block;font-weight:600;margin-top:8px}
+.path small{display:block;color:var(--mute);font-size:14px}
+@media(max-width:640px){.path{grid-template-columns:minmax(0,1fr);gap:18px}.path::before{left:7px;right:auto;top:6px;bottom:6px;width:1px;height:auto}.path div{padding:0 0 0 34px}}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{padding:14px 0 14px 26px;border-top:1px solid var(--line);position:relative}
+.facts li::before{content:"";position:absolute;left:2px;top:24px;width:8px;height:8px;border-radius:50%;background:var(--peach)}
+
+.quote{margin-top:88px;background:var(--bg2);border-top:1px solid #dde7de;border-bottom:1px solid #dde7de}
+.quote .in{padding-top:64px;padding-bottom:64px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.quote svg{width:90px}
+.quote p{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,3vw,34px);line-height:1.3;margin:0;max-width:30em}
+@media(max-width:640px){.quote .in{grid-template-columns:minmax(0,1fr)}}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px}
+.steps div{padding-top:16px;border-top:2px solid var(--peach)}
+.steps b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:23px;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:16px}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px}
+@media(max-width:820px){.faq{grid-template-columns:minmax(0,1fr);gap:20px}}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px;padding:18px 34px 18px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-family:Fraunces,Georgia,serif;font-size:28px;color:var(--green2)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--mute);max-width:40em}
+
+.book{margin-top:96px;background:radial-gradient(100% 120% at 10% 0%,#24584a 0%,var(--green) 50%,var(--deep) 100%);color:var(--cream);padding:80px 0}
+.bgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:start}
+@media(max-width:820px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+.book h2{color:var(--cream)}
+.book .lede{color:#cfdccd}
+.book .note{margin-top:26px;font-size:15px;color:#a9bfac}
+.book .note a{color:#f5c3a8}
+form{box-shadow:0 30px 70px rgba(0,0,0,.25);background:var(--card);color:var(--ink);border-radius:28px;padding:30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form .w{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr);padding:22px}}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--mute)}
+input,select,textarea{min-height:50px;border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:0 14px;font-size:16px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green2);outline-offset:0;border-color:transparent}
+textarea{padding:12px 14px;min-height:130px;resize:vertical}
+form .btn{width:100%}
+#fmsg{font-weight:600;margin:10px 0 0;min-height:1.4em;font-size:15px}
+#fmsg.bad{color:var(--rust)}#fmsg.ok{color:var(--green2)}
+.fnote{font-size:14px;color:var(--mute);margin:4px 0 0}
+
+footer{background:var(--deep);color:#a9bfac;font-size:14px;padding:28px 0 40px}
+footer .in{display:flex;gap:10px 30px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+ <div class="in">
+  <nav>
+   <a class="logo" href="#top"><i></i>Humza Rashid Advising</a>
+   <a class="l" href="#session">The session</a>
+   <a class="l" href="#about">About</a>
+   <a class="l" href="#faq">FAQ</a>
+   <a class="btn lime" href="#intake" style="min-height:44px;padding:0 20px">Book a session</a>
+  </nav>
+  <div class="hgrid">
+   <div>
+    <div class="kick">One-on-one strategy for pre-meds</div>
+    <h1>An hour to plan your path to <em>medical school.</em></h1>
+    <p class="sub">I'm Humza, an MD candidate at UConn with an MBA from Emory Goizueta, finishing an MPH at Harvard Chan. In one focused session, we look at where you stand and decide what to do next.</p>
+    <div class="cta">
+     <a class="btn lime" href="#intake">Book a session · $100</a>
+    </div>
+   </div>
+   <svg class="art" viewBox="0 0 460 420" fill="none" aria-hidden="true">
+    <circle cx="300" cy="150" r="92" fill="#f2a77c"/>
+    <g stroke="#8fb89c" stroke-width="1.1" stroke-opacity=".75">
+     <ellipse cx="230" cy="215" rx="70" ry="44"/><ellipse cx="230" cy="215" rx="125" ry="80"/><ellipse cx="230" cy="215" rx="180" ry="116"/><ellipse cx="230" cy="215" rx="215" ry="72" transform="rotate(-20 230 215)"/>
+    </g>
+    <g stroke="#f4efe3" stroke-width="1.6" stroke-linecap="round">
+     <path d="M168 70v64c0 36 28 62 62 62s62-26 62-62V70"/>
+     <path d="M152 70h32M276 70h32"/>
+     <path d="M230 196v70c0 32 24 54 56 54s54-22 54-50v-30"/>
+     <circle cx="340" cy="226" r="18"/>
+    </g>
+    <circle cx="340" cy="226" r="7" fill="#fbf8f2"/>
+    <circle cx="70" cy="330" r="5" fill="#fbf8f2"/><circle cx="410" cy="340" r="3" fill="#f2a77c"/>
+   </svg>
+  </div>
+  <div class="creds">
+   <div><b>Boston College '22</b><span>BS Biology, Phi Beta Kappa</span></div>
+   <div><b>Emory Goizueta</b><span>MBA, 2026</span></div>
+   <div><b>Harvard Chan</b><span>MPH candidate, 2027</span></div>
+   <div><b>UConn School of Medicine</b><span>MD candidate, 2028</span></div>
+  </div>
+ </div>
+</header>
+
+<section id="session"><div class="in">
+ <div class="eyebrow">The session</div>
+ <h2>One hour, built around you.</h2>
+ <p class="lede">Bring your questions and your résumé. You leave knowing what's strong, what's missing and what to do next.</p>
+ <div class="offer">
+  <div class="l">
+   <h3>Strategy session</h3>
+   <div class="price">$100<small>/ 60 min</small></div>
+   <p>Live on Zoom, with a written follow-up.</p>
+   <a class="btn lime" href="#intake">Book a session</a>
+   <svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><g stroke="#8fb89c" stroke-width="1"><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="90"/></g><circle cx="100" cy="100" r="8" fill="#f2a77c"/></svg>
+  </div>
+  <div class="r">
+   <h4>What we'll cover</h4>
+   <ul class="cover">
+    <li><div><b>Your profile, area by area</b><span>Academics, clinical work, research, service and leadership.</span></div></li>
+    <li><div><b>Your story</b><span>Why medicine, and the thread that ties your experiences together.</span></div></li>
+    <li><div><b>Your timeline and school list</b><span>Direct entry or a gap year, and where to aim.</span></div></li>
+    <li><div><b>Dual degrees, if they're on your mind</b><span>How to think about MD/MBA or an MPH, and when.</span></div></li>
+    <li><div><b>Your next steps in writing</b><span>A follow-up email with your top priorities.</span></div></li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="in">
+ <div class="eyebrow">Who it's for</div>
+ <h2>Wherever you are on the path.</h2>
+ <div class="who">
+  <div><h3>Early pre-meds</h3><p>Freshmen and sophomores who want to know which experiences matter and how to go deep on a few.</p></div>
+  <div><h3>Applying soon</h3><p>Juniors, seniors and gap-year applicants who want a clear plan and a second set of eyes before they apply.</p></div>
+  <div><h3>Weighing a dual degree</h3><p>Students considering MD/MBA or public health training who want to know how to explain why they need both.</p></div>
+ </div>
+</div></section>
+
+<section id="about"><div class="in">
+ <div class="about">
+  <div>
+   <div class="eyebrow">About me</div>
+   <h2>Medicine, business and public health.</h2>
+   <p>I started medical school at UConn the summer after graduating from <b>Boston College</b>. Since then I've finished an <b>MBA at Emory Goizueta</b> and I'm now completing an <b>MPH in Health Management at Harvard Chan</b>.</p>
+   <p>I've done each of these applications myself, so I can speak to them first-hand. I've also helped other students get into medical school, including at <b>Penn State</b>.</p>
+  </div>
+  <ul class="facts">
+   <li>Helped students get into medical school, including Penn State</li>
+   <li>Research in health policy at Brigham and Women's Hospital, imaging AI at Emory and cardio-oncology at UConn Health</li>
+   <li>Five peer-reviewed papers, two as first author</li>
+   <li>Rose Service Learning Fellowship at Harvard Chan</li>
+   <li>Class representative on UConn's curriculum committee</li>
+  </ul>
+ </div>
+ <div class="path" aria-label="Education timeline">
+  <div><b>2022</b><span>Boston College</span><small>BS Biology</small></div>
+  <div><b>2026</b><span>Emory Goizueta</span><small>MBA</small></div>
+  <div class="now"><b>2027</b><span>Harvard Chan</span><small>MPH, in progress</small></div>
+  <div><b>2028</b><span>UConn</span><small>MD, in progress</small></div>
+ </div>
+</div></section>
+
+<section><div class="in">
+ <div class="eyebrow">How it works</div>
+ <h2>Four simple steps.</h2>
+ <div class="steps">
+  <div><b>Tell me about you</b><span>Fill out the short intake form so I come in knowing your stage and goals.</span></div>
+  <div><b>Pick a time</b><span>I'll email you a few open times and payment details. Venmo or Zelle is due before we meet.</span></div>
+  <div><b>Meet on Zoom</b><span>We work through your profile, your story and your questions.</span></div>
+  <div><b>Get your next steps</b><span>A follow-up email lists your top priorities.</span></div>
+ </div>
+</div></section>
+
+<section id="faq"><div class="in faq">
+ <div><div class="eyebrow">Questions</div><h2>Good to know.</h2></div>
+ <div>
+  <details><summary>Will you write my essays?</summary><p>No. I give feedback, ask questions and suggest structure. Applicants certify that their application is their own work, so every word stays yours.</p></details>
+  <details><summary>Can you guarantee I'll get in?</summary><p>No one honestly can. I help you make smart choices and present your strongest application.</p></details>
+  <details><summary>Are you on an admissions committee?</summary><p>No. I don't serve on any admissions committee, and this service isn't connected to any school's admissions process.</p></details>
+  <details><summary>Is this affiliated with UConn, Emory, Harvard or Boston College?</summary><p>No. This is my own independent service. I name the schools only to describe my training.</p></details>
+  <details><summary>What if I need to reschedule or cancel?</summary><p>You can reschedule for free up to 24 hours before your session. If you cancel at least 24 hours before, you get a full refund. Cancellations within 24 hours and missed sessions aren't refunded.</p></details>
+  <details><summary>I'm in high school. Can I book?</summary><p>Yes, with a parent or guardian. They book, pay and are welcome to join the session.</p></details>
+ </div>
+</div></section>
+
+<section class="book" id="intake"><div class="in bgrid">
+ <div>
+  <div class="eyebrow" style="color:#f5c3a8">Book a session</div>
+  <h2>Start with a few questions.</h2>
+  <p class="lede">It takes about three minutes. When you're done, your answers open in an email to me, and I'll reply with open times and payment details.</p>
+  <p class="note">Prefer email? Write to me at <a href="mailto:humzarashid2@gmail.com">humzarashid2@gmail.com</a>.</p>
+ </div>
+ <form id="form" novalidate>
+  <label>Name<input id="f_name" autocomplete="name" required></label>
+  <label>Email<input id="f_email" type="email" autocomplete="email" required></label>
+  <label>Where you are now<select id="f_stage" required>
+   <option value="">Choose one</option><option>High school student</option><option>College freshman or sophomore</option><option>College junior or senior</option><option>Applying this cycle</option><option>Gap year or graduate</option><option>Reapplicant</option><option>Considering MD/MBA or MPH</option>
+  </select></label>
+  <label>Programs you're aiming for<select id="f_track">
+   <option value="">Choose one</option><option>MD or DO</option><option>MD/MBA</option><option>MD/MPH or MPH</option><option>Not sure yet</option>
+  </select></label>
+  <label class="w">School and year (optional)<input id="f_school" autocomplete="organization"></label>
+  <label class="w">Your goals and top questions<textarea id="f_goals" required placeholder="What you're working toward and what you'd most like help with"></textarea></label>
+  <div class="w">
+   <button class="btn dark" id="send" type="submit">Continue to email</button>
+   <p id="fmsg" role="status"></p>
+   <a class="btn dark" id="mail" href="mailto:humzarashid2@gmail.com" target="_blank" rel="noopener" style="display:none;margin-top:8px">Open email again</a>
+   <button class="btn" id="copy" type="button" style="display:none;margin-top:8px;background:var(--bg2);color:var(--green)">Copy my answers</button>
+   <p class="fnote" id="fallback">Nothing is sent until you hit send in your email.</p>
+  </div>
+ </form>
+</div></section>
+
+<footer><div class="in">
+ <span>Humza Rashid Advising · humzarashid2@gmail.com</span>
+ <span>An independent service, not affiliated with or endorsed by the University of Connecticut, Emory University, Harvard University or Boston College. Advising doesn't guarantee admission.</span>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const TO="humzarashid2@gmail.com";
+const msg=(t,c)=>{$("fmsg").textContent=t;$("fmsg").className=c||""};
+let last="";
+$("form").addEventListener("submit",e=>{
+ e.preventDefault();
+ const v={name:$("f_name").value.trim(),email:$("f_email").value.trim(),stage:$("f_stage").value,track:$("f_track").value,school:$("f_school").value.trim(),goals:$("f_goals").value.trim()};
+ if(!v.name||!v.email||!v.stage||!v.goals){msg("Please add your name, email, stage and goals.","bad");return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email)){msg("Please check your email address.","bad");return}
+ last=`Name: ${v.name}\nEmail: ${v.email}\nWhere I am now: ${v.stage}\nPrograms I'm aiming for: ${v.track||"Not sure yet"}\nSchool and year: ${v.school||"Not given"}\n\nMy goals and top questions:\n${v.goals}\n`;
+ const href=`mailto:${TO}?subject=${encodeURIComponent("Strategy session request: "+v.name)}&body=${encodeURIComponent(last)}`;
+ const a=$("mail");a.href=href;a.style.display="";$("copy").style.display="";
+ a.click();
+ msg("Your email should open with your answers filled in. Just hit send. If it didn't open, copy your answers and email them to "+TO+".","ok");
+});
+$("copy").addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText(last);msg("Copied. Paste it into an email to "+TO+".","ok")}
+ catch(e){msg("Couldn't copy here. Please email "+TO+" directly.","bad")}
+});
+}
+</script>
+</body>
+</html>
